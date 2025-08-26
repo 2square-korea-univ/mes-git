@@ -1,5 +1,5 @@
 def main():
-    import requests
+
     print("Hello from v9!")
 
 
